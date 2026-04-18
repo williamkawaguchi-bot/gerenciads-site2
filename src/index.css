@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Brand tokens */
+    --navy: 214 59% 26%;          /*  #1B3A6B */
+    --blue: 210 65% 50%;          /*  #2D7DD2 */
+    --gold: 46 89% 57%;           /*  #F4C430 */
+
+    --background: 0 0% 100%;
+    --foreground: 214 59% 14%;
+    --card: 0 0% 100%;
+    --card-foreground: 214 59% 14%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 214 59% 14%;
+
+    --primary: 214 59% 26%;               /* navy */
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 210 40% 96%;
+    --secondary-foreground: 214 59% 26%;
+
+    --muted: 214 20% 96%;
+    --muted-foreground: 214 15% 45%;
+
+    --accent: 210 65% 50%;                /* blue */
+    --accent-foreground: 0 0% 100%;
+
+    --highlight: 46 89% 57%;              /* gold */
+    --highlight-foreground: 214 59% 14%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 214 30% 90%;
+    --input: 214 30% 90%;
+    --ring: 210 65% 50%;
+
+    --chart-1: 214 59% 26%;
+    --chart-2: 210 65% 50%;
+    --chart-3: 46 89% 57%;
